@@ -48,4 +48,4 @@ Jump straight into our most popular sections:
 
 <br>
 
-*Last updated: $(date)*
+*Last updated: December 21, 2025 at 00:00 UTC*
