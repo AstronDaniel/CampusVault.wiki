@@ -1,58 +1,51 @@
-# CampusVault Wiki
+# 🏛️ Welcome to CampusVault
 
-<div class="hero-section">
-  <div class="hero-content">
-    <h1 class="hero-title">CampusVault</h1>
-    <p class="hero-subtitle">Your Digital Campus Resource Hub</p>
-    <div class="hero-actions">
-      <a href="User-Documentation/Getting-Started" class="btn btn-primary">Get Started</a>
-      <a href="https://github.com/AstronDaniel/CampusVault" class="btn btn-secondary">View Source</a>
-    </div>
-  </div>
-</div>
-
-## Quick Navigation
-
-<div class="navigation-grid">
-  <div class="nav-card">
-    <div class="nav-icon">📚</div>
-    <h3><a href="User-Documentation">User Documentation</a></h3>
-    <p>Learn how to use CampusVault effectively</p>
-  </div>
-  
-  <div class="nav-card">
-    <div class="nav-icon">⚙️</div>
-    <h3><a href="Developer-Documentation">Developer Documentation</a></h3>
-    <p>Technical guides for contributors</p>
-  </div>
-  
-  <div class="nav-card">
-    <div class="nav-icon">📋</div>
-    <h3><a href="Project-Information">Project Information</a></h3>
-    <p>About the project and roadmap</p>
-  </div>
-  
-  <div class="nav-card">
-    <div class="nav-icon">👥</div>
-    <h3><a href="Community-Resources">Community Resources</a></h3>
-    <p>Support and community guidelines</p>
-  </div>
-</div>
-
-## Featured Content
-
-- **[Getting Started Guide](User-Documentation/Getting-Started)** - New to CampusVault? Start here!
-- **[API Documentation](Developer-Documentation/API-Documentation)** - Complete API reference
-- **[Contributing Guide](Developer-Documentation/Contributing-Guide)** - How to contribute to the project
-- **[FAQ](Community-Resources/FAQ)** - Frequently asked questions
-
-## Quick Stats
-
-- 📱 **Mobile-First Design** - Optimized for all devices
-- 🔒 **Secure** - Built with security best practices
-- 🚀 **Fast** - Optimized performance
-- 🌐 **Open Source** - Community-driven development
+> **Your Digital Campus Resource Hub**
+>
+> *Empowering the academic community with seamless access to knowledge, tools, and collaboration.*
 
 ---
+
+## 🚀 Start Your Journey
+
+CampusVault is more than just a repository; it is a comprehensive ecosystem designed to streamline your educational experience. Whether you are here to learn, build, or organize, we have curated the perfect path for you.
+
+| **📚 User Documentation** | **⚙️ Developer Hub** |
+| :--- | :--- |
+| **Master the Platform**<br>Discover how to leverage every feature of CampusVault to enhance your productivity.<br><br>[**Explore User Guides →**](User-Documentation) | **Build the Future**<br>Dive into the architecture, explore the API, and contribute to the codebase.<br><br>[**View Technical Docs →**](Developer-Documentation) |
+
+| **📋 Project Insights** | **👥 Community & Support** |
+| :--- | :--- |
+| **Our Vision & Roadmap**<br>Understand the philosophy behind the project and see where we are heading next.<br><br>[**Read About Us →**](Project-Information) | **Join the Conversation**<br>Connect with other users, ask questions, and find support within our community.<br><br>[**Get Involved →**](Community-Resources) |
+
+---
+
+## ✨ Why CampusVault?
+
+We are committed to excellence in every line of code and every user interaction.
+
+*   **📱 Mobile-First Design** — *Optimized for the modern student on the go.*
+*   **🔒 Uncompromising Security** — *Built with industry-standard practices to keep your data safe.*
+*   **🚀 Blazing Fast Performance** — *Engineered for speed, ensuring you get what you need, when you need it.*
+*   **🌐 Open Source at Heart** — *Transparent, community-driven, and free for everyone.*
+
+## 🔍 Featured Resources
+
+Jump straight into our most popular sections:
+
+*   [**Getting Started Guide**](User-Documentation/Getting-Started) — *The essential first step for new users.*
+*   [**API Documentation**](Developer-Documentation/API-Documentation) — *Complete reference for integrators.*
+*   [**Contributing Guide**](Developer-Documentation/Contributing-Guide) — *How you can make an impact.*
+*   [**FAQ**](Community-Resources/FAQ) — *Answers to common questions.*
+
+---
+
+<div align="center">
+
+[**View Source on GitHub**](https://github.com/AstronDaniel/CampusVault) • [**Report an Issue**](https://github.com/AstronDaniel/CampusVault/issues)
+
+</div>
+
+<br>
 
 *Last updated: $(date)*
