@@ -1,53 +1,80 @@
-# Custom Styles
+# 🎨 Style Guide
 
-This page contains the custom CSS styling for the CampusVault wiki, implementing Material Design 3 theming.
+> **Design System & Standards**
+>
+> *A reference for the visual language and Markdown patterns used across the CampusVault wiki.*
 
-```css
-/* Material Design 3 Color Palette */
-:root {
-  /* Primary Colors */
-  --md-primary: #6750A4;
-  --md-on-primary: #FFFFFF;
-  --md-primary-container: #EADDFF;
-  --md-on-primary-container: #21005D;
-  
-  /* Secondary Colors */
-  --md-secondary: #625B71;
-  --md-on-secondary: #FFFFFF;
-  --md-secondary-container: #E8DEF8;
-  --md-on-secondary-container: #1D192B;
-  
-  /* Tertiary Colors */
-  --md-tertiary: #7D5260;
-  --md-on-tertiary: #FFFFFF;
-  --md-tertiary-container: #FFD8E4;
-  --md-on-tertiary-container: #31111D;
-  
-  /* Surface Colors */
-  --md-surface: #FFFBFE;
-  --md-on-surface: #1C1B1F;
-  --md-surface-variant: #E7E0EC;
-  --md-on-surface-variant: #49454F;
-  
-  /* Background Colors */
-  --md-background: #FFFBFE;
-  --md-on-background: #1C1B1F;
-  
-  /* Error Colors */
-  --md-error: #BA1A1A;
-  --md-on-error: #FFFFFF;
-  --md-error-container: #FFDAD6;
-  --md-on-error-container: #410002;
-  
-  /* Outline Colors */
-  --md-outline: #79747E;
-  --md-outline-variant: #CAC4D0;
-  
-  /* Shadow and Elevation */
-  --md-shadow: #000000;
-  --md-elevation-1: 0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
-  --md-elevation-2: 0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 2px 6px 2px rgba(0, 0, 0, 0.15);
-  --md-elevation-3: 0px 1px 3px 0px rgba(0, 0, 0, 0.3), 0px 4px 8px 3px rgba(0, 0, 0, 0.15);
+---
+
+## 🧱 Core Components
+
+We use standard Markdown elements enhanced with structural patterns to create a consistent and professional look.
+
+### 1. Page Headers
+
+Every page begins with a Title and a Blockquote Subtitle.
+
+**Markdown:**
+```markdown
+# 📄 Page Title
+
+> **Subtitle Text**
+>
+> *A brief, italicized description of the page's purpose.*
+```
+
+**Preview:**
+# 📄 Page Title
+
+> **Subtitle Text**
+>
+> *A brief, italicized description of the page's purpose.*
+
+---
+
+### 2. Navigation Grids
+
+We use Markdown tables to create grid-like navigation menus. This ensures compatibility across all Markdown viewers while looking organized.
+
+**Markdown:**
+```markdown
+| **📚 Section A** | **⚙️ Section B** |
+| :--- | :--- |
+| **Title A**<br>Description.<br><br>[**Link →**](Link) | **Title B**<br>Description.<br><br>[**Link →**](Link) |
+```
+
+**Preview:**
+| **📚 Section A** | **⚙️ Section B** |
+| :--- | :--- |
+| **Title A**<br>Description.<br><br>[**Link →**](Link) | **Title B**<br>Description.<br><br>[**Link →**](Link) |
+
+---
+
+### 3. Iconography
+
+We use a consistent set of emojis to denote different types of content.
+
+*   **📚 Documentation**: User guides, manuals.
+*   **⚙️ Technical**: Developer docs, API, configuration.
+*   **📋 Information**: Project info, roadmap, changelog.
+*   **👥 Community**: Support, FAQ, team.
+*   **🚀 Action**: Getting started, deployment, launch.
+*   **💡 Feature**: Tutorials, tips, highlights.
+*   **⚠️ Warning**: Important notices, troubleshooting.
+
+---
+
+### 4. Call-to-Action Links
+
+Links are styled with bold text and arrows to encourage clicking.
+
+*   Standard Link: `[Link Text](url)`
+*   **Action Link**: `[**Link Text →**](url)`
+
+---
+
+[**← Wiki Guidelines**](Wiki-Guidelines) • [**Back to Home**](Home)
+
   
   /* Typography Scale */
   --md-font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;

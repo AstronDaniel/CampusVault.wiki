@@ -1,102 +1,89 @@
-# Wiki Guidelines
+# 📖 Wiki Guidelines
 
-This page provides guidelines for maintaining and contributing to the CampusVault wiki.
+> **Maintaining Excellence in Documentation**
+>
+> *Standards and best practices for contributing to the CampusVault wiki.*
 
-## Content Organization
+---
+
+## 🗂️ Content Organization
+
+We maintain a strict hierarchical structure to ensure easy navigation.
 
 ### Directory Structure
-The wiki follows a hierarchical structure with four main sections:
 
-1. **User Documentation** - End-user guides and tutorials
-2. **Developer Documentation** - Technical documentation for contributors
-3. **Project Information** - About the project, roadmap, and media
-4. **Community Resources** - Support, FAQ, and community guidelines
+1.  **📚 User Documentation** — *End-user guides and tutorials.*
+2.  **⚙️ Developer Documentation** — *Technical docs for contributors.*
+3.  **📋 Project Information** — *About the project, roadmap, and media.*
+4.  **👥 Community Resources** — *Support, FAQ, and guidelines.*
 
-### Page Naming Conventions
-- Use descriptive, kebab-case names for pages (e.g., `Getting-Started`, `API-Documentation`)
-- Organize related pages in logical groups using forward slashes (e.g., `User-Documentation/Getting-Started`)
-- Keep page names concise but descriptive
+### Naming Conventions
 
-## Styling Guidelines
+*   **Kebab-Case**: Use `kebab-case` for all filenames (e.g., `Getting-Started`, `API-Documentation`).
+*   **Logical Grouping**: Use forward slashes to group related pages (e.g., `User-Documentation/Getting-Started`).
+*   **Descriptive**: Names should be concise but clearly indicate the page content.
 
-### Using Custom Styles
-The wiki includes a comprehensive Material Design 3 styling system. Key components include:
+## 🎨 Styling Guidelines
 
-#### Hero Sections
-```html
-<div class="hero-section">
-  <div class="hero-content">
-    <h1 class="hero-title">Page Title</h1>
-    <p class="hero-subtitle">Brief description</p>
-  </div>
-</div>
+We prioritize standard Markdown for compatibility and accessibility, enhanced with structural elements.
+
+### Key Components
+
+#### Headers & Blockquotes
+Every page starts with a clear H1 title and a blockquote description.
+
+```markdown
+# 📄 Page Title
+
+> **Subtitle or Tagline**
+>
+> *Brief description of the page content.*
 ```
 
-#### Navigation Cards
-```html
-<div class="navigation-grid">
-  <div class="nav-card">
-    <div class="nav-icon">📚</div>
-    <h3><a href="link">Title</a></h3>
-    <p>Description</p>
-  </div>
-</div>
+#### Navigation Tables
+Use Markdown tables for main navigation sections to create a grid-like layout.
+
+```markdown
+| **Section 1** | **Section 2** |
+| :--- | :--- |
+| Description...<br>[**Link →**](Link) | Description...<br>[**Link →**](Link) |
 ```
 
-#### Buttons
-```html
-<a href="link" class="btn btn-primary">Primary Action</a>
-<a href="link" class="btn btn-secondary">Secondary Action</a>
-```
+#### Icons
+Use emojis to add visual cues to headers and lists (e.g., 🚀, 📚, ⚙️).
 
-### Color Palette
-The wiki uses Material Design 3 colors:
-- **Primary**: #6750A4 (Purple)
-- **Secondary**: #625B71 (Gray-Purple)
-- **Tertiary**: #7D5260 (Mauve)
-- **Surface**: #FFFBFE (Light background)
-
-## Content Standards
+## 📝 Content Standards
 
 ### Writing Style
-- Use clear, concise language
-- Write in active voice when possible
-- Include code examples for technical content
-- Add screenshots and visual aids where helpful
-- Keep paragraphs short and scannable
+*   **Clear & Concise**: Avoid jargon where possible.
+*   **Active Voice**: "Click the button" instead of "The button should be clicked."
+*   **Visuals**: Use screenshots and code blocks generously.
 
 ### Markdown Best Practices
-- Use proper heading hierarchy (H1 for page title, H2 for main sections, etc.)
-- Include table of contents for longer pages
-- Use code blocks with language specification for syntax highlighting
-- Add alt text for images
-- Use consistent formatting for links and references
+*   **Hierarchy**: Use H1, H2, H3 correctly.
+*   **Code Blocks**: Always specify the language for syntax highlighting.
+    ```markdown
+    ```python
+    print("Hello World")
+    ```
+    ```
+*   **Links**: Use relative links for internal wiki pages.
 
-### Page Structure
-Each page should include:
-1. **Clear title** (H1)
-2. **Brief introduction** explaining the page purpose
-3. **Table of contents** (for longer pages)
-4. **Main content** organized with proper headings
-5. **Navigation links** to related pages
-6. **Footer** with consistent styling
+## 🧭 Navigation
 
-## Navigation Guidelines
+### Footer Navigation
+Every page must end with a navigation footer.
 
-### Cross-References
-- Link to related pages within content
-- Use descriptive link text (avoid "click here")
-- Include "What's Next" suggestions at the end of pages
-- Maintain consistent navigation patterns
-
-### Breadcrumbs
-Include navigation breadcrumbs at the bottom of pages:
 ```markdown
 ---
-[← Parent Section](Parent-Page) | [Back to Home](Home) | [Next Section →](Next-Page)
+
+[**← Previous Section**](Previous-Page) • [**Back to Home**](Home) • [**Next Section →**](Next-Page)
 ```
 
-## Media Guidelines
+---
+
+[**← Back to Home**](Home)
+
 
 ### Images
 - Use high-quality images from Unsplash or original screenshots
